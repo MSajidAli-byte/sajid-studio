@@ -6,6 +6,22 @@ Built with **React 18**, **TypeScript**, **Tailwind CSS**, **Motion (Framer Moti
 
 ---
 
+## 📸 Visual Gallery & Interface Previews
+
+### 1. Hero Interface & Radial Spotlight Cursor Mask
+![Hero Interface & Radial Spotlight Cursor Mask](./src/assets/images/portfolio_hero_preview_1786046912893.jpg)
+*Real-time radial cursor spotlight tracking across `M SAJID ALI` typography revealing the underlying cyber matrix texture and AI engineer portrait.*
+
+### 2. PRISMA 2020 Literature Review (SLR) Flow Diagram
+![PRISMA 2020 Literature Review Flow Diagram](./src/assets/images/prisma_flow_preview_1786046927050.jpg)
+*Full PRISMA 2020 systematic flowchart tracking $n = 3,033$ initial database identification records through screening, eligibility, and $n = 69$ included empirical studies.*
+
+### 3. Interactive AI Twin Chat Assistant
+![Interactive AI Twin Chat Assistant](./src/assets/images/ai_twin_preview_1786046940201.jpg)
+*Slide-over chatbot drawer powered by Gemini 3.6 Flash providing instant answers about Sajid's 10-year career, RAG architectures, and publications.*
+
+---
+
 ## 🌟 Key Application Features
 
 ### 1. Radial Cursor Spotlight Masking Heading
